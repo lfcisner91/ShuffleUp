@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "629990708378",
+    "project_id": "shuffleup-8c6ec",
+    "storage_bucket": "shuffleup-8c6ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629990708378:android:e33928ef52c296c739bb23",
+        "android_client_info": {
+          "package_name": "com.shuffleup.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNvGrq2r6T9ZMIDEJr1aoQ1r8I8vrVOks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629990708378:android:b3c5b10248618dc639bb23",
+        "android_client_info": {
+          "package_name": "com.shuffleupapp.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNvGrq2r6T9ZMIDEJr1aoQ1r8I8vrVOks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
